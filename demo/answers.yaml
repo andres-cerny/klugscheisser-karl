@@ -1,0 +1,43 @@
+# What a model might write for the demo questions, written by hand. Three sentences are wrong on purpose:
+# an invented quote, a true quote under a wrong number, and a quote that says something else.
+- frage: Wie hat Mira Falkensteig gegen Tannwil gespielt?
+  saetze:
+    - satz: Mira Falkensteig erzielte beim 4:2 gegen Tannwil zwei Tore und bereitete einen Treffer vor.
+      belege:
+        - {url: "https://liga.example/spiele/murbach-tannwil", zitat: erzielte zwei Tore und bereitete einen Treffer vor}
+    - satz: Beide Tore fielen im Schlussdrittel und entschieden das Spitzenspiel.
+      belege:
+        - {url: "https://anzeiger.example/sport/falkensteig-fuehrt-murbach", zitat: Mit zwei Toren im Schlussdrittel entschied Mira Falkensteig das Spitzenspiel gegen Tannwil}
+        - {url: "https://liga.example/spiele/murbach-tannwil", zitat: Mira Falkensteig erzielte zwei Tore}
+    - satz: Sie nannte es das beste Spiel ihrer Karriere.
+      belege:
+        - {url: "https://anzeiger.example/sport/falkensteig-fuehrt-murbach", zitat: Das war das beste Spiel meiner Karriere}
+    - satz: Sie steht in dieser Saison bei 41 Toren.
+      belege:
+        - {url: "https://liga.example/spielerinnen/falkensteig", zitat: In dieser Saison 14 Tore und 11 Vorlagen in 15 Spielen}
+  luecken: [Ihre Eiszeit ist nicht gespeichert.]
+- frage: Wer fehlt Murbach verletzt?
+  saetze:
+    - satz: Lena-Marie Lützelau fällt mit einem Kreuzbandriss für den Rest der Saison aus.
+      belege:
+        - {url: "https://liga.example/teams/murbach/aufgebot", zitat: Sie fällt mit einem Kreuzbandriss für den Rest der Saison aus, art: gesundheit}
+    - satz: Sie will in neun Monaten wieder auf dem Eis stehen.
+      belege:
+        - {url: "https://social.example/lena.luetzelau/1", zitat: In neun Monaten will ich wieder auf dem Eis stehen, art: gesundheit}
+- frage: Wechselt Jorina Talwinkel den Verein?
+  saetze:
+    - satz: Jorina Talwinkel soll vor einem Wechsel nach Schweden stehen, der Verein kommentiert das nicht.
+      belege:
+        - {url: "https://klatsch.example/talwinkel-wechsel", zitat: soll vor einem Wechsel nach Schweden stehen}
+    - satz: Jorina Talwinkel hat ihren Vertrag bis Ende der nächsten Saison verlängert.
+      belege:
+        - {url: "https://tannwil.example/news/talwinkel-vertrag", zitat: Vertrag beim SC Tannwil bis Ende der nächsten Saison verlängert}
+- frage: Was macht Zoé Brühlacker neben dem Eishockey?
+  saetze:
+    - satz: Zoé Brühlacker studiert Bauingenieurwesen.
+      belege:
+        - {url: "https://anzeiger.example/portrait/bruehlacker", zitat: studiert neben dem Eishockey Bauingenieurwesen}
+        - {url: "https://liga.example/spielerinnen/bruehlacker", zitat: "Studium: Bauingenieurwesen"}
+    - satz: Zoé Brühlacker arbeitet nebenbei als Trainerin einer Juniorinnenmannschaft.
+      belege:
+        - {url: "https://anzeiger.example/portrait/bruehlacker", zitat: Ins Tor kam sie}

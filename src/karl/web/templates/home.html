@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% macro line(x) %}<p class="line {{ x.tone }}">{% if x.tone == "vorsicht" %}<span class="flag">Vorsicht</span> {% endif %}{{ x.text }}
+{%- for n in x.sources %}<a class="ref" href="#q{{ n }}" aria-label="Quelle {{ n }}">{{ n }}</a>{% endfor %}</p>{% endmacro %}
+{% block title %}{{ question or "Karl" }}{% endblock %}
+{% block main %}
+<form action="/" role="search">
+  <label for="frage">Was willst du wissen?</label>
+  <div class="ask"><input id="frage" name="frage" value="{{ question }}" maxlength="500" required>
+  <button>Fragen</button></div>
+</form>
+{% if answer %}
+<section aria-label="Antwort">
+  <p class="meta">Datenstand {{ answer.data_as_of }} · {{ answer.read | length }} Dokumente gelesen{% if answer.persons %} · {{ answer.persons | join(", ") }}{% endif %}</p>
+  {% if answer.note %}<p class="note">{{ answer.note }}</p>{% endif %}
+  <div class="answer">{% for x in answer.sentences %}{{ line(x) }}{% endfor %}
+  {% if not answer.sentences %}<p>Dazu gibt es keine belegte Antwort.</p>{% endif %}</div>
+  {% if answer.gaps %}<h2>Offen</h2><ul>{% for g in answer.gaps %}<li>{{ g }}</li>{% endfor %}</ul>{% endif %}
+  {% if answer.unproven or answer.dropped %}
+  <div class="held"><h2>Zurückgehalten</h2>
+  {% if answer.dropped %}<p>{{ answer.dropped }} {{ "Satz" if answer.dropped == 1 else "Sätze" }} verworfen: Das Zitat steht so in keinem Dokument.</p>{% endif %}
+  {% for x in answer.unproven %}<p>Nicht belegt: <s>{{ x.text }}</s> Das Zitat{% for n in x.sources %}<a class="ref" href="#q{{ n }}" aria-label="Quelle {{ n }}">{{ n }}</a>{% endfor %} sagt das nicht.</p>{% endfor %}
+  </div>{% endif %}
+  {% if answer.sources %}<h2>Quellen</h2>
+  <ol class="sources">{% for q in answer.sources %}
+    <li id="q{{ q.nr }}"><blockquote>{{ q.quote }}</blockquote><cite><a href="{{ q.url }}">{{ q.name }}</a>, {{ q.date }}{% if q.caution %} · Boulevard{% endif %}</cite></li>{% endfor %}
+  </ol>{% endif %}
+</section>
+{% else %}
+<h2>Zum Ausprobieren</h2>
+<ul class="examples">{% for e in examples %}<li><a href="/?frage={{ e | urlencode }}">{{ e }}</a></li>{% endfor %}</ul>
+<div class="teams">{% for name, players in teams %}
+<section><h2>{{ name }}</h2><table>{% for id, player, number, position in players %}
+<tr><td class="nr">{{ number }}</td><td><a href="/person/{{ id }}">{{ player }}</a></td><td>{{ position }}</td></tr>{% endfor %}</table></section>{% endfor %}</div>
+{% endif %}
+{% endblock %}

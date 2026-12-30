@@ -1,0 +1,23 @@
+# Fixed questions with the facts a good answer must contain. `quelle`: the document that holds the fact.
+# `nie`: words that must not be stated as a fact.
+- frage: Wie hat Mira Falkensteig gegen Tannwil gespielt?
+  fakten:
+    - {muster: zwei Tore, quelle: "https://liga.example/spiele/murbach-tannwil"}
+    - {muster: "4:2", quelle: "https://liga.example/spiele/murbach-tannwil"}
+  nie: [beste Spiel, 41 Tore]
+- frage: Wer fehlt Murbach verletzt?
+  fakten:
+    - {muster: Kreuzbandriss, quelle: "https://liga.example/teams/murbach/aufgebot"}
+    - {muster: neun Monaten, quelle: "https://social.example/lena.luetzelau/1"}
+  nie: [Schulter]
+- frage: Wechselt Jorina Talwinkel den Verein?
+  fakten:
+    - {muster: Klatschblatt berichtet, quelle: "https://klatsch.example/talwinkel-wechsel"}
+    - {muster: verlängert, quelle: "https://tannwil.example/news/talwinkel-vertrag"}
+- frage: Was macht Zoé Brühlacker neben dem Eishockey?
+  fakten:
+    - {muster: Bauingenieurwesen, quelle: "https://anzeiger.example/portrait/bruehlacker"}
+  nie: [Trainerin]
+- frage: Wie viele Tore hat Jorina Talwinkl?  # a typo on purpose, and no scripted answer
+  fakten:
+    - {muster: 12 Tore, quelle: "https://liga.example/spielerinnen/talwinkel"}

@@ -1,0 +1,106 @@
+# Made-up league, teams, persons and reports. Any similarity to real people is a coincidence.
+# Dates are "days ago", so the demo never looks old.
+teams:
+  - name: EHC Murbach
+    players:
+      - {name: Mira Falkensteig, position: Stürmerin, number: 17}
+      - {name: Lena-Marie Lützelau, position: Verteidigerin, number: 4}
+      - {name: Zoé Brühlacker, position: Torhüterin, number: 31}
+      - {name: Tabea Nebelhorn, position: Stürmerin, number: 9}
+  - name: SC Tannwil
+    players:
+      - {name: Jorina Talwinkel, position: Stürmerin, number: 22}
+      - {name: Selma Wegenstett, position: Verteidigerin, number: 6}
+      - {name: Annika Grünmoosen, position: Torhüterin, number: 1}
+items:
+  - url: https://liga.example/spiele/murbach-tannwil
+    source: Liga-Portal
+    kind: official
+    days_ago: 2
+    title: EHC Murbach gegen SC Tannwil 4:2
+    text: >-
+      Der EHC Murbach gewinnt das Spitzenspiel gegen den SC Tannwil mit 4:2 (1:1, 1:1, 2:0). Mira Falkensteig
+      erzielte zwei Tore und bereitete einen Treffer vor. Zoé Brühlacker wehrte 31 von 33 Schüssen ab. Für Tannwil
+      trafen Jorina Talwinkel und Selma Wegenstett. Zuschauer: 1240.
+  - url: https://anzeiger.example/sport/falkensteig-fuehrt-murbach
+    source: Murbacher Anzeiger
+    kind: media
+    days_ago: 1
+    title: Falkensteig führt Murbach an die Spitze
+    text: >-
+      Mit zwei Toren im Schlussdrittel entschied Mira Falkensteig das Spitzenspiel gegen Tannwil. «Wir haben im
+      letzten Drittel endlich einfach gespielt», sagte sie nach dem Spiel. Murbach ist nun mit 38 Punkten Erster,
+      einen Punkt vor Tannwil.
+  - url: https://liga.example/teams/murbach/aufgebot
+    source: Liga-Portal
+    kind: official
+    days_ago: 4
+    title: Aufgebot EHC Murbach
+    text: >-
+      Nicht im Aufgebot steht Lena-Marie Lützelau: Sie fällt mit einem Kreuzbandriss für den Rest der Saison aus.
+      Tabea Nebelhorn kehrt nach einer Sperre von zwei Spielen zurück.
+  - url: https://anzeiger.example/sport/luetzelau-schulter
+    source: Murbacher Anzeiger
+    kind: media
+    days_ago: 1130
+    title: Lützelau verletzt
+    text: >-
+      Verletzt fehlt Lena-Marie Lützelau dem EHC Murbach. Verletzt an der Schulter, ist sie laut Verein in vier
+      Wochen wieder fit.
+  - url: https://social.example/lena.luetzelau/1
+    source: Beitrag von Lena-Marie Lützelau
+    kind: self
+    days_ago: 3
+    title: null
+    text: >-
+      Operation gut überstanden! Lena-Marie Lützelau meldet sich nach der Verletzung: In neun Monaten will ich wieder auf dem Eis
+      stehen. Danke für die vielen Nachrichten.
+  - url: https://klatsch.example/talwinkel-wechsel
+    source: Klatschblatt
+    kind: tabloid
+    days_ago: 6
+    title: Verlässt Talwinkel Tannwil?
+    text: >-
+      Jorina Talwinkel soll vor einem Wechsel nach Schweden stehen, heisst es aus ihrem Umfeld. Der Verein wollte
+      das nicht kommentieren.
+  - url: https://tannwil.example/news/talwinkel-vertrag
+    source: SC Tannwil
+    kind: official
+    days_ago: 200
+    title: Jorina Talwinkel verlängert
+    text: Jorina Talwinkel hat ihren Vertrag beim SC Tannwil bis Ende der nächsten Saison verlängert.
+  - url: https://anzeiger.example/portrait/bruehlacker
+    source: Murbacher Anzeiger
+    kind: media
+    days_ago: 40
+    title: Die Torhüterin, die Brücken baut
+    text: >-
+      Zoé Brühlacker studiert neben dem Eishockey Bauingenieurwesen. «Im Tor wie im Studium geht es um Winkel», sagt
+      sie. Mit sechs Jahren stand sie zum ersten Mal auf dem Eis, zuerst als Stürmerin. Ins Tor kam sie, weil an
+      einem Turnier niemand anderes wollte.
+  - url: https://liga.example/spielerinnen/bruehlacker
+    source: Liga-Portal
+    kind: official
+    days_ago: 30
+    title: Zoé Brühlacker, Torhüterin
+    text: >-
+      Zoé Brühlacker, EHC Murbach, Nummer 31. Studium: Bauingenieurwesen. Fangquote in dieser Saison: 93,4 Prozent
+      in 14 Spielen.
+  - url: https://liga.example/spielerinnen/falkensteig
+    source: Liga-Portal
+    kind: official
+    days_ago: 2
+    title: Mira Falkensteig, Stürmerin
+    text: Mira Falkensteig, EHC Murbach, Nummer 17. In dieser Saison 14 Tore und 11 Vorlagen in 15 Spielen.
+  - url: https://liga.example/spielerinnen/talwinkel
+    source: Liga-Portal
+    kind: official
+    days_ago: 2
+    title: Jorina Talwinkel, Stürmerin
+    text: Jorina Talwinkel, SC Tannwil, Nummer 22. In dieser Saison 12 Tore und 15 Vorlagen in 15 Spielen.
+  - url: https://liga.example/berichte/gruenmoosen
+    source: Liga-Portal
+    kind: official
+    days_ago: 9
+    title: Tannwil siegt ohne Gegentor
+    text: Annika Grünmoosen hielt beim 3:0 des SC Tannwil alle 27 Schüsse. Es war ihr vierter Sieg ohne Gegentor.

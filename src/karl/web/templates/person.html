@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}{{ athlete.full_name }}{% endblock %}
+{% block main %}
+<h1>{{ athlete.full_name }}</h1>
+<p class="meta">{{ athlete.position }} · Nummer {{ athlete.number }} · {{ athlete.team.name }}</p>
+<h2>Gespeichert, neueste zuerst</h2>
+{% for i in items %}<article>
+  <p class="meta">{{ i.published_at.strftime("%d.%m.%Y") }} · <a href="{{ i.url }}">{{ i.source_name }}</a>{% if i.caution %} · <span class="flag">Vorsicht</span>{% endif %}</p>
+  {% if i.title %}<h3>{{ i.title }}</h3>{% endif %}<p>{{ i.text }}</p>
+</article>{% endfor %}
+{% endblock %}

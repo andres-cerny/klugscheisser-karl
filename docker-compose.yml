@@ -1,0 +1,9 @@
+services:
+  db:
+    image: pgvector/pgvector:pg17
+    environment: {POSTGRES_USER: karl, POSTGRES_PASSWORD: karl, POSTGRES_DB: karl}
+    ports: ["127.0.0.1:5432:5432"]
+    healthcheck:
+      test: [CMD, pg_isready, -U, karl, -h, 127.0.0.1]
+      interval: 2s
+      retries: 30

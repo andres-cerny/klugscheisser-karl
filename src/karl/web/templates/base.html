@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}Karl{% endblock %}</title>
+<link rel="stylesheet" href="/static/karl.css">
+</head>
+<body>
+<header><a class="brand" href="/">Klugscheisser Karl</a>
+{% if demo_mode %}<span class="demo">Demo: erfundene Liga, vorbereitete Antworten</span>{% endif %}</header>
+<main>{% block main %}{% endblock %}</main>
+</body>
+</html>
